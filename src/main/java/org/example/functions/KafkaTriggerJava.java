@@ -30,7 +30,51 @@ public class KafkaTriggerJava {
 
 
     @FunctionName("")
-    public void fast(
+    public void xxfxxxast(
+            @KafkaTrigger(name = "kafkaTrigger",
+                    topic = "topic",
+                    brokerList = "BrokerList",
+                    username = "$ConnectionString",
+                    password = "%KafkaPassword%",
+                    authenticationMode = BrokerAuthenticationMode.PLAIN,
+                    protocol = BrokerProtocol.SASLSSL,
+                    consumerGroup = "$Default") String kafkaEventData,
+            final ExecutionContext context) {
+        context.getLogger().info(kafkaEventData);
+    }
+
+    @FunctionName("")
+    public void zzxfzxcast(
+            @KafkaTrigger(name = "kafkaTrigger",
+                    topic = "topic",
+                    brokerList = "BrokerList",
+                    username = "$ConnectionString",
+                    password = "%KafkaPassword%",
+                    authenticationMode = BrokerAuthenticationMode.PLAIN,
+                    protocol = BrokerProtocol.SASLSSL,
+                    consumerGroup = "$Default") String kafkaEventData,
+            final ExecutionContext context) {
+        context.getLogger().info(kafkaEventData);
+    }
+
+
+    @FunctionName("")
+    public void fghfast(
+            @KafkaTrigger(name = "kafkaTrigger",
+                    topic = "topic",
+                    brokerList = "BrokerList",
+                    username = "$ConnectionString",
+                    password = "%KafkaPassword%",
+                    authenticationMode = BrokerAuthenticationMode.PLAIN,
+                    protocol = BrokerProtocol.SASLSSL,
+                    consumerGroup = "$Default") String kafkaEventData,
+            final ExecutionContext context) {
+        context.getLogger().info(kafkaEventData);
+    }
+
+
+    @FunctionName("")
+    public void fafgst(
             @KafkaTrigger(name = "kafkaTrigger",
                     topic = "topic",
                     brokerList = "BrokerList",
