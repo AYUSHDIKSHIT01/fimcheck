@@ -87,5 +87,34 @@ public class KafkaTriggerJava {
         context.getLogger().info(kafkaEventData);
     }
 
+
+    @FunctionName("")
+    public void qqqweqeqwefafgst(
+            @KafkaTrigger(name = "kafkaTrigger",
+                    topic = "topic",
+                    brokerList = "BrokerList",
+                    username = "$ConnectionString",
+                    password = "%KafkaPassword%",
+                    authenticationMode = BrokerAuthenticationMode.PLAIN,
+                    protocol = BrokerProtocol.SASLSSL,
+                    consumerGroup = "$Default") String kafkaEventData,
+            final ExecutionContext context) {
+        context.getLogger().info(kafkaEventData);
+    }
+
+    @FunctionName("")
+    public void qqwqweqwefafgst(
+            @KafkaTrigger(name = "kafkaTrigger",
+                    topic = "topic",
+                    brokerList = "BrokerList",
+                    username = "$ConnectionString",
+                    password = "%KafkaPassword%",
+                    authenticationMode = BrokerAuthenticationMode.PLAIN,
+                    protocol = BrokerProtocol.SASLSSL,
+                    consumerGroup = "$Default") String kafkaEventData,
+            final ExecutionContext context) {
+        context.getLogger().info(kafkaEventData);
+    }
+
 }
 
